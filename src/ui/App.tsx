@@ -110,7 +110,7 @@ export default function App() {
   return (
     <div className="app">
       <div className="left">
-        <h1>Movie Information</h1>
+        <h1><img src="/logo.svg" alt="" width={32} height={32} style={{ verticalAlign: "middle" }} /> Movie Information</h1>
 
         {loading && (
           <div aria-live="polite" className="center loading">
